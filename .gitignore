@@ -1,0 +1,15 @@
+# Build output
+build/
+DerivedData/
+*.xcarchive
+
+# Xcode per-user state
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+
+# Generated sample data (Scripts/make-fixture.sh)
+Fixture/
+
+# macOS
+.DS_Store
